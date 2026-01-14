@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">FINAL PROJECT BP</string>
+
+    <!-- Halaman Login -->
+    <string name="login_title">LOGIN</string>
+    <string name="username_hint">USERNAME</string>
+    <string name="password_hint">PASSWORD</string>
+    <string name="create_account_label">JIKA BELUM MEMPUNYAI AKUN:</string>
+    <string name="create_account_button">BUAT AKUN</string>
+    <string name="quote_login">"Hutan adalah perpustakaan tertua di bumi, penuh dengan kisah kehidupan. Jangan biarkan buku-buku itu terbakar menjadi abu."</string>
+
+    <!-- Navigasi Bawah -->
+    <string name="menu_berita">Berita</string>
+    <string name="menu_donasi">Donasi</string>
+    <string name="menu_profil">Profil</string>
+
+    <!-- Halaman Berita -->
+    <string name="berita_header">Berita Terbaru</string>
+    <string name="berita_empty">Belum ada berita saat ini.</string>
+
+    <!-- Halaman Donasi -->
+    <string name="donasi_header">Mari Berdonasi</string>
+    <string name="donasi_button">Donasi Sekarang</string>
+
+    <!-- Halaman Profil -->
+    <string name="profil_header">Profil</string>
+    <string name="logout">Logout</string>
+    <string name="profile_username_placeholder">Username</string>
+    <string name="profile_email_placeholder">user@example.com</string>
+    <string name="profile_active_donor">Donatur Aktif</string>
+    <string name="profile_inactive_donor">Donatur Tidak Aktif</string>
+    <string name="profile_donation_history">Riwayat Donasi</string>
+    <string name="profile_end_of_list">--- Akhir Dari Daftar Donasi ---</string>
+
+    <!-- Dialog -->
+    <string name="dialog_delete_title">Konfirmasi Hapus</string>
+    <string name="dialog_delete_message">Apakah Anda yakin ingin menghapus berita ini?</string>
+    <string name="dialog_positive_button">Hapus</string>
+    <string name="dialog_negative_button">Batal</string>
+</resources>

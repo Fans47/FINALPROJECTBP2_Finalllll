@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:clipToPadding="false"
+    tools:context=".ui.home.DonasiFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- Card untuk Gambar -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_header"
+            android:layout_width="0dp"
+            android:layout_height="200dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView
+                android:id="@+id/iv_donasi_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                tools:src="@tools:sample/backgrounds/scenic" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Judul dan Deskripsi di luar Card -->
+        <TextView
+            android:id="@+id/tv_donasi_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Berita 1"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6"
+            app:layout_constraintTop_toBottomOf="@id/card_header"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_donasi_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="sadsadasdasdadsasdasd"
+            app:layout_constraintTop_toBottomOf="@id/tv_donasi_title"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Dropdown untuk memilih berita -->
+        <Spinner
+            android:id="@+id/spinner_berita"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/search_bar_background"
+            android:paddingHorizontal="12dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_donasi_description"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Form Input -->
+        <EditText
+            android:id="@+id/et_nama"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/search_bar_background"
+            android:hint="Nama..."
+            android:inputType="textPersonName"
+            android:paddingHorizontal="20dp"
+            app:layout_constraintTop_toBottomOf="@id/spinner_berita"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/et_no_hp"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/search_bar_background"
+            android:hint="No. HP..."
+            android:inputType="phone"
+            android:paddingHorizontal="20dp"
+            app:layout_constraintTop_toBottomOf="@id/et_nama"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <EditText
+            android:id="@+id/et_nominal"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/search_bar_background"
+            android:hint="Nominal..."
+            android:inputType="numberDecimal"
+            android:paddingHorizontal="20dp"
+            app:layout_constraintTop_toBottomOf="@id/et_no_hp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Bagian QR Code dan Konfirmasi -->
+        <ImageView
+            android:id="@+id/iv_qr_code"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_marginTop="32dp"
+            android:scaleType="fitCenter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/et_nominal"
+            tools:src="@tools:sample/avatars" /> 
+
+        <TextView
+            android:id="@+id/tv_min_donation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MIN 10000"
+            app:layout_constraintBottom_toTopOf="@id/btn_konfirmasi"
+            app:layout_constraintStart_toStartOf="@id/btn_konfirmasi"
+            app:layout_constraintEnd_toEndOf="@id/btn_konfirmasi"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_konfirmasi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/button_confirm_background"
+            android:text="Konfirmasi"
+            android:textColor="@android:color/white"
+            app:layout_constraintBottom_toBottomOf="@id/iv_qr_code"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_qr_code" />
+
+        <!-- Spacer View to push content up -->
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="116dp"
+            app:layout_constraintTop_toBottomOf="@+id/iv_qr_code" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

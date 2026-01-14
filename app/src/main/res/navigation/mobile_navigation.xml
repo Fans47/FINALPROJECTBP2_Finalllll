@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_berita">
+
+    <fragment
+        android:id="@+id/navigation_berita"
+        android:name="com.example.finalprojectbp.ui.home.BeritaFragment"
+        android:label="@string/menu_berita"
+        tools:layout="@layout/fragment_berita">
+        <action
+            android:id="@+id/action_berita_to_addBerita"
+            app:destination="@id/navigation_add_berita" />
+        <action
+            android:id="@+id/action_berita_to_editBerita"
+            app:destination="@id/navigation_add_berita" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_donasi"
+        android:name="com.example.finalprojectbp.ui.home.DonasiFragment"
+        android:label="@string/menu_donasi"
+        tools:layout="@layout/fragment_donasi">
+        <action
+            android:id="@+id/action_donasi_to_terimaKasih"
+            app:destination="@id/navigation_terima_kasih"
+            app:popUpTo="@id/navigation_donasi" 
+            app:popUpToInclusive="true"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profil"
+        android:name="com.example.finalprojectbp.ui.home.ProfilFragment"
+        android:label="@string/menu_profil"
+        tools:layout="@layout/fragment_profil" />
+
+    <fragment
+        android:id="@+id/navigation_terima_kasih"
+        android:name="com.example.finalprojectbp.ui.home.TerimaKasihFragment"
+        android:label="Terima Kasih"
+        tools:layout="@layout/fragment_terima_kasih" >
+        <action
+            android:id="@+id/action_terimaKasih_to_profil"
+            app:destination="@id/navigation_profil"
+            app:popUpTo="@id/navigation_terima_kasih"
+            app:popUpToInclusive="true"
+            app:enterAnim="@android:anim/fade_in"
+            app:exitAnim="@android:anim/fade_out" />
+    </fragment>
+    
+    <fragment
+        android:id="@+id/navigation_add_berita"
+        android:name="com.example.finalprojectbp.ui.home.AddBeritaFragment"
+        android:label="Tambah Berita"
+        tools:layout="@layout/fragment_add_berita" >
+        <argument
+            android:name="berita_id"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+</navigation>
